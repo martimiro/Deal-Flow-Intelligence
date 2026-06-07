@@ -1,0 +1,8 @@
+# Variables de entorno
+.env
+
+# Variantes comunes
+.env.local
+.env.development
+.env.production
+.env.test
